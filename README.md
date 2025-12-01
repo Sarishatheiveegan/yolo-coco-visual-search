@@ -1,4 +1,4 @@
-#  YOLOv11 Image Search using Streamlit
+# YOLOv11 Image Search using Streamlit
 
 ##  Project Title
 **YOLOv11-Based Image Search and Object Detection Web Application**
